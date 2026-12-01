@@ -2,54 +2,81 @@
 
 <div align="center">
 
-# Hi, I'm Paras Jain
+# Paras Jain
 
-### Senior Android Engineer | Kotlin • Jetpack Compose • Android Architecture
+### Senior Android Engineer · Kotlin · Jetpack Compose · Mobile Architecture
 
-Building reliable, scalable Android experiences and exploring full-stack engineering.
+**I build production-ready Android products—not just screens.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-parasj--jain-181717?style=flat&logo=github)](https://github.com/parasj-jain)
-[![Android](https://img.shields.io/badge/Android-Engineer-3DDC84?style=flat&logo=android&logoColor=white)](https://developer.android.com/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Expert-7F52FF?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+10+ years of software engineering experience across FinTech, EdTech, E-Commerce, and OTT.
+
+[GitHub](https://github.com/parasj-jain) · [Repositories](https://github.com/parasj-jain?tab=repositories)
 
 </div>
 
 ---
 
-## About me
+## Profile
 
-I'm a software engineer with **10+ years of experience** building Android applications across **FinTech, EdTech, E-Commerce, and OTT** domains.
+I'm a Senior Android Engineer focused on building reliable, maintainable, and scalable mobile applications. My core expertise is native Android development with Kotlin and Java, modern UI with Jetpack Compose, and architecture that supports long-term product evolution.
 
-My primary focus is native Android development with Kotlin and modern Android libraries. I enjoy designing maintainable application architectures, improving performance, building polished user experiences, and taking products from idea to production.
+I work across the engineering lifecycle: understanding product requirements, making architecture and implementation decisions, delivering features, investigating performance and reliability issues, improving test coverage, and supporting CI/CD and releases.
 
-I also work with backend and web technologies, which helps me contribute across the product stack.
+My experience spans **FinTech, EdTech, E-Commerce, and OTT** products. I also work with backend and web technologies, which helps me reason about systems beyond the Android client.
 
-- **Primary focus:** Native Android, Kotlin, Jetpack Compose
-- **Architecture:** Clean Architecture, MVVM, MVI, modular and maintainable design
-- **Engineering interests:** App performance, testing, security, developer experience, and scalable systems
-- **Additional stack:** Node.js, TypeScript, Fastify, MongoDB, React, and Next.js
+## Engineering focus
 
-## Tech stack
+- **Android engineering:** Kotlin, Java, Jetpack Compose, Android SDK, AndroidX, Coroutines, Flow
+- **Architecture:** Clean Architecture, MVVM, MVI, modular design, state management, dependency injection
+- **Quality and reliability:** Unit testing, integration testing, debugging, performance, crash diagnostics, secure implementation
+- **Delivery:** CI/CD, build and release workflows, code reviews, maintainability, developer experience
+- **Backend and web:** Node.js, TypeScript, Fastify, MongoDB, React, Next.js
 
-**Android**
+I care about the engineering decisions behind a feature: clear boundaries, predictable state, resilient networking, thoughtful error handling, testability, and performance that holds up as an application grows.
+
+## Selected work
+
+### [TrackIt — Personal Finance App](https://github.com/parasj-jain/TrackIt)
+
+A personal finance product for tracking income and expenses, organizing transactions, managing budgets, and understanding spending patterns.
+
+**Engineering highlights**
+- Native Android experience built with Kotlin and Jetpack Compose
+- Layered application architecture and separation of concerns
+- Transaction workflows, filtering, budgets, and financial insights
+- Authentication and app-level security features
+
+**Stack:** Kotlin · Jetpack Compose · AndroidX · Firebase
+
+### [Expense-Android — Android Application](https://github.com/parasj-jain/Expense-Android)
+
+An Android expense-tracking application with technical documentation covering architecture, product behavior, development setup, and implementation decisions.
+
+**Engineering highlights**
+- Modern Android UI and application architecture
+- Authentication and Firebase integrations
+- Project documentation and explicit architecture decisions
+
+**Stack:** Kotlin · Jetpack Compose · Clean Architecture · MVVM/MVI · Hilt · Retrofit
+
+### [my-expense-server — Backend Service](https://github.com/parasj-jain/my-expense-server)
+
+Backend service in the expense-tracking ecosystem.
+
+**Stack:** Node.js · TypeScript · MongoDB
+
+[Explore all repositories →](https://github.com/parasj-jain?tab=repositories)
+
+## Technology
+
+<div align="center">
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
-![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat)
+![Coroutines](https://img.shields.io/badge/Kotlin%20Coroutines-7F52FF?style=flat)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-
-**Architecture and engineering**
-
-![MVVM](https://img.shields.io/badge/MVVM-Architecture-59666C?style=flat)
-![MVI](https://img.shields.io/badge/MVI-Architecture-59666C?style=flat)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-2F6FEB?style=flat)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-**Backend and web**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -58,48 +85,31 @@ I also work with backend and web technologies, which helps me contribute across 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-## Featured projects
+</div>
 
-### [TrackIt](https://github.com/parasj-jain/TrackIt)
-A personal finance and expense tracking application focused on helping users record transactions, organize spending, manage budgets, and understand their financial activity.
+## How I approach engineering
 
-**Built with:** Kotlin, Jetpack Compose, Clean Architecture, MVVM/MVI
-
-### [Expense-Android](https://github.com/parasj-jain/Expense-Android)
-An Android expense-tracking application and ongoing engineering project. The repository includes application code and technical documentation.
-
-**Built with:** Kotlin, Jetpack Compose, AndroidX, Firebase
-
-### [my-expense-server](https://github.com/parasj-jain/my-expense-server)
-Backend service supporting the expense-tracking ecosystem.
-
-**Built with:** Node.js, TypeScript, MongoDB
-
-### [TrackIt-Web](https://github.com/parasj-jain/TrackIt-Web)
-Web project in the TrackIt ecosystem.
-
-Explore more in my [repositories](https://github.com/parasj-jain?tab=repositories).
+1. **Understand the problem** — clarify user needs, constraints, and expected behavior before choosing an implementation.
+2. **Design for change** — keep responsibilities separated and make domain logic testable.
+3. **Build for production** — consider loading, errors, offline and network conditions, security, and accessibility.
+4. **Verify quality** — use automated tests, diagnostics, and code review to reduce regressions.
+5. **Improve continuously** — document decisions and refine performance, maintainability, and delivery workflows.
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=parasj-jain&show_icons=true&hide_border=true&rank_icon=github" alt="Paras Jain's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parasj-jain&layout=compact&hide_border=true" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=parasj-jain&hide_border=true" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=parasj-jain&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parasj-jain&layout=compact&hide_border=true" alt="Most used programming languages" />
 
 </div>
-
-## Let's connect
-
-- GitHub: [@parasj-jain](https://github.com/parasj-jain)
-- LinkedIn: [Find me on LinkedIn](https://www.linkedin.com/)
 
 ---
 
 <div align="center">
 
-*Always learning. Always building.*
+**Interested in building thoughtful, dependable software and solving complex engineering problems.**
+
+[Connect on GitHub](https://github.com/parasj-jain)
 
 </div>
