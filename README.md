@@ -4,102 +4,143 @@
 
 # Paras Jain
 
-### Senior Android Engineer · Kotlin · Jetpack Compose · Mobile Architecture
+### Staff Android Engineer | Mobile Architecture · Kotlin · Jetpack Compose
 
-**I build production-ready Android products—not just screens.**
+**Building production-grade mobile products and the platforms that support them.**
 
-10+ years of software engineering experience across FinTech, EdTech, E-Commerce, and OTT.
+10+ years across FinTech, OTT, EdTech, and E-Commerce · Gurgaon, India · Open to Remote
 
-[GitHub](https://github.com/parasj-jain) · [Repositories](https://github.com/parasj-jain?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parasjain-android)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/parasj-jain)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:parasjain11894@gmail.com)
 
 </div>
 
 ---
 
-## Profile
+## Engineering profile
 
-I'm a Senior Android Engineer focused on building reliable, maintainable, and scalable mobile applications. My core expertise is native Android development with Kotlin and Java, modern UI with Jetpack Compose, and architecture that supports long-term product evolution.
+I'm a software engineer with **10+ years of experience** designing, scaling, and modernizing production applications. My core strength is Android engineering—Kotlin, Java, Jetpack Compose, multi-module architecture, and performance engineering—with additional experience building backend services and developer platforms.
 
-I work across the engineering lifecycle: understanding product requirements, making architecture and implementation decisions, delivering features, investigating performance and reliability issues, improving test coverage, and supporting CI/CD and releases.
+I work at the intersection of hands-on implementation and technical leadership: shaping architecture, setting engineering standards, leading technical initiatives, improving reliability, and aligning mobile, backend, and infrastructure teams.
 
-My experience spans **FinTech, EdTech, E-Commerce, and OTT** products. I also work with backend and web technologies, which helps me reason about systems beyond the Android client.
+My work has delivered measurable outcomes, including:
 
-## Engineering focus
+| Engineering outcome | Impact |
+|---|---:|
+| Crash-free users | Improved from **95% to 99.5%** |
+| Android build times | Reduced by **30%** |
+| Development velocity | Increased by **40%** |
+| Payment conversion | Improved by **5%** |
+| Cold-start performance | Improved by **20%** |
+| Automated test coverage | Increased by **80%** |
+| Regression issues | Reduced by **50%** |
 
-- **Android engineering:** Kotlin, Java, Jetpack Compose, Android SDK, AndroidX, Coroutines, Flow
-- **Architecture:** Clean Architecture, MVVM, MVI, modular design, state management, dependency injection
-- **Quality and reliability:** Unit testing, integration testing, debugging, performance, crash diagnostics, secure implementation
-- **Delivery:** CI/CD, build and release workflows, code reviews, maintainability, developer experience
-- **Backend and web:** Node.js, TypeScript, Fastify, MongoDB, React, Next.js
+## Core expertise
 
-I care about the engineering decisions behind a feature: clear boundaries, predictable state, resilient networking, thoughtful error handling, testability, and performance that holds up as an application grows.
+- **Android:** Kotlin, Java, Jetpack Compose, Android Jetpack, Coroutines, Flow, RxJava, Hilt, Dagger 2, Room, Navigation, Retrofit
+- **Mobile architecture:** Clean Architecture, multi-module architecture, MVVM, MVI, backend-driven UI, Android TV, ExoPlayer, Leanback
+- **Performance & quality:** Macrobenchmark, Baseline Profiles, startup optimization, Firebase Crashlytics, TDD, JUnit, MockK
+- **Backend & platform:** Node.js, Fastify, MongoDB, REST APIs, webhooks, authentication, RBAC, observability
+- **Frontend:** React.js, Next.js, Tailwind CSS
+- **Cloud & delivery:** Azure App Service, GitHub Actions, CI/CD, Jenkins, GitLab
 
-## Selected work
+## Professional experience
+
+### Principal Software Engineer · Ozura
+*June 2025 – Present · Remote*
+
+Building a developer platform and security-sensitive infrastructure.
+
+- Architected a centralized developer observability platform for API activity, events, logs, and webhook execution, including automated PCI-data sanitization.
+- Designed unified authentication and RBAC for API keys, headers, and access tokens across approximately 100 API endpoints.
+- Built a centralized email notification service adopted across Ozura microservices.
+- Architected a service-status platform with minute-level health monitoring and 90-day availability history.
+- Engineered at-least-once webhook delivery with idempotency keys, exponential backoff, and failed-delivery logging.
+- Deployed backend services on Azure App Service with GitHub Actions CI/CD.
+
+### Senior Android Developer · MoneyGram
+*February 2024 – May 2025 · Global FinTech*
+
+- Led Jetpack Compose adoption across two engineering squads, establishing migration strategy, reusable UI patterns, and standards; improved development velocity by **40%**.
+- Ran UX optimization and controlled A/B experiments that improved payment conversion by **5%**.
+- Increased automated test coverage by **80%**.
+- Optimized cold-start performance by **20%**.
+- Delivered global money-transfer features using Kotlin, Compose, MVVM, and Clean Architecture.
+
+### Principal Engineer, Android · Airtel Xstream Play
+*July 2022 – November 2023 · OTT*
+
+- Drove multi-module architecture adoption, reducing build times by **30%**.
+- Improved crash-free users from **95% to 99.5%**.
+- Improved Android TV development and QA workflows through runtime environment selection in a single build.
+- Built CI/CD pipelines that reduced regression issues by **50%**.
+- Established Android engineering standards and led **3 Android developers** through technical planning, reviews, and production delivery.
+- Led architecture and release management for streaming experiences using Kotlin, ExoPlayer, Android TV, and Leanback.
+
+### Senior Android Engineer · PayU
+*June 2021 – July 2022 · FinTech*
+
+- Delivered end-to-end neo-banking, deposits, and rewards features for a payments app serving **10M+ users**.
+- Migrated legacy modules to MVVM and Clean Architecture.
+- Built reusable backend-driven UI components adopted by **3 other teams**.
+
+### Android Developer · SplashLearn
+*August 2019 – June 2021 · EdTech*
+
+- Improved user engagement by **25%** through performance tuning and UX improvements, serving **1M+ learners**.
+
+### Android Developer · Learning Blocks Technologies & Dew Solutions
+*January 2016 – August 2019 · E-Commerce / EdTech*
+
+- Built Android applications across EdTech and E-Commerce.
+- Improved E-Commerce transaction success rate by **20%** and implemented OAuth-based sign-in.
+
+## Selected projects
 
 ### [TrackIt — Personal Finance App](https://github.com/parasj-jain/TrackIt)
 
-A personal finance product for tracking income and expenses, organizing transactions, managing budgets, and understanding spending patterns.
+A personal finance application for recording income and expenses, organizing transactions, managing budgets, and understanding spending patterns.
 
-**Engineering highlights**
-- Native Android experience built with Kotlin and Jetpack Compose
-- Layered application architecture and separation of concerns
-- Transaction workflows, filtering, budgets, and financial insights
-- Authentication and app-level security features
+**Focus:** Android product engineering · Kotlin · Jetpack Compose · application architecture
 
-**Stack:** Kotlin · Jetpack Compose · AndroidX · Firebase
+### [Expense-Android](https://github.com/parasj-jain/Expense-Android)
 
-### [Expense-Android — Android Application](https://github.com/parasj-jain/Expense-Android)
+An Android expense-tracking application with technical documentation covering product behavior, architecture, development setup, and implementation decisions.
 
-An Android expense-tracking application with technical documentation covering architecture, product behavior, development setup, and implementation decisions.
+**Focus:** Modern Android · Clean Architecture · MVVM/MVI · Firebase · engineering documentation
 
-**Engineering highlights**
-- Modern Android UI and application architecture
-- Authentication and Firebase integrations
-- Project documentation and explicit architecture decisions
-
-**Stack:** Kotlin · Jetpack Compose · Clean Architecture · MVVM/MVI · Hilt · Retrofit
-
-### [my-expense-server — Backend Service](https://github.com/parasj-jain/my-expense-server)
+### [my-expense-server](https://github.com/parasj-jain/my-expense-server)
 
 Backend service in the expense-tracking ecosystem.
 
-**Stack:** Node.js · TypeScript · MongoDB
+**Focus:** Node.js · TypeScript · MongoDB
 
 [Explore all repositories →](https://github.com/parasj-jain?tab=repositories)
 
-## Technology
+## Engineering principles
 
-<div align="center">
+- **Architecture should enable delivery:** establish clear boundaries and modularity without adding unnecessary complexity.
+- **Performance is a product feature:** measure startup, runtime behavior, build times, and user-perceived responsiveness.
+- **Reliability must be designed in:** invest in observability, automated tests, resilient networking, and safe release practices.
+- **Security belongs throughout the lifecycle:** apply least privilege, protect sensitive data, and make secure defaults part of platform design.
+- **Leadership is technical leverage:** document decisions, establish shared standards, mentor engineers, and unblock teams.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
-![Coroutines](https://img.shields.io/badge/Kotlin%20Coroutines-7F52FF?style=flat)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+## Recognition & problem solving
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+- **HIGHFLIER Award — Airtel (2023):** multi-module architecture rollout.
+- **ThankU Award — PayU (2021):** FinTech feature delivery and Clean Architecture migration.
+- Solved **950+ LeetCode problems**.
 
-</div>
+## Education
 
-## How I approach engineering
-
-1. **Understand the problem** — clarify user needs, constraints, and expected behavior before choosing an implementation.
-2. **Design for change** — keep responsibilities separated and make domain logic testable.
-3. **Build for production** — consider loading, errors, offline and network conditions, security, and accessibility.
-4. **Verify quality** — use automated tests, diagnostics, and code review to reduce regressions.
-5. **Improve continuously** — document decisions and refine performance, maintainability, and delivery workflows.
+**B.Tech, Computer Science** · Poornima College of Engineering, Jaipur · 2015
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=parasj-jain&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=parasj-jain&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parasj-jain&layout=compact&hide_border=true" alt="Most used programming languages" />
 
 </div>
@@ -108,8 +149,8 @@ Backend service in the expense-tracking ecosystem.
 
 <div align="center">
 
-**Interested in building thoughtful, dependable software and solving complex engineering problems.**
+**Open to conversations about Staff / Principal Android engineering, mobile architecture, and platform engineering.**
 
-[Connect on GitHub](https://github.com/parasj-jain)
+[LinkedIn](https://www.linkedin.com/in/parasjain-android) · [Email](mailto:parasjain11894@gmail.com) · [GitHub](https://github.com/parasj-jain)
 
 </div>
