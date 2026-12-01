@@ -96,27 +96,19 @@ Building a developer platform and security-sensitive infrastructure.
 - Built Android applications across EdTech and E-Commerce.
 - Improved E-Commerce transaction success rate by **20%** and implemented OAuth-based sign-in.
 
-## Selected projects
+## Featured project
 
 ### [TrackIt — Personal Finance App](https://github.com/parasj-jain/TrackIt)
 
 A personal finance application for recording income and expenses, organizing transactions, managing budgets, and understanding spending patterns.
 
-**Focus:** Android product engineering · Kotlin · Jetpack Compose · application architecture
+**Engineering focus**
+- Native Android product development with Kotlin and Jetpack Compose
+- Maintainable application architecture and clear separation of concerns
+- Transaction workflows, expense organization, budgets, and financial insights
+- Authentication and app-level security
 
-### [Expense-Android](https://github.com/parasj-jain/Expense-Android)
-
-An Android expense-tracking application with technical documentation covering product behavior, architecture, development setup, and implementation decisions.
-
-**Focus:** Modern Android · Clean Architecture · MVVM/MVI · Firebase · engineering documentation
-
-### [my-expense-server](https://github.com/parasj-jain/my-expense-server)
-
-Backend service in the expense-tracking ecosystem.
-
-**Focus:** Node.js · TypeScript · MongoDB
-
-[Explore all repositories →](https://github.com/parasj-jain?tab=repositories)
+**Technologies:** Kotlin · Jetpack Compose · Android · Firebase
 
 ## Engineering principles
 
